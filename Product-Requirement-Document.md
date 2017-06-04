@@ -14,7 +14,7 @@ The spatial views won't be as fast as the mapreduce views.
 
 ### Target Release
 
-Sherlock
+0.0.1
 
 ## Requirements
 
