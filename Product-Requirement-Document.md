@@ -2,10 +2,12 @@
 
 | Version | Summary | Date | By |
 |:-------:|:-------:|:----:|:--:|
-| 0.1 | The start of the document to include all project requirements | 04/06/2017 | Raghad |     
+| 0.1 | The start of the document to include all project requirements | 04/06/2017 | yangboz |     
 | 0.2 | 			
 
 ## General Description
+
+MutiChain based Dockerized Microservices include tensorflow powered AI and Python front-end user interface.
 
 ### Feature Perspective
 
