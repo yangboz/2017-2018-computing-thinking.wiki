@@ -8,6 +8,7 @@
 ## General Description
 
 MutiChain based Dockerized Microservices include tensorflow powered AI and Python front-end user interface.
+区块链承载的可编排，资源调度，弹性伸缩的容器化平台提供基于人工智能围棋相关的计算机思维一系列微服务.
 
 ### Feature Perspective
 
