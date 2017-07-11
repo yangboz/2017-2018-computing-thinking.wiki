@@ -2,6 +2,7 @@
 
 | 端口号|服务名|
 :---: | ---
+| 80|Wordpress围棋Wiki|
 | 1883|ActiveMQ消息服务|
 | 1902|Thrift估分服务|
 | 5000|Online-Go网页|
