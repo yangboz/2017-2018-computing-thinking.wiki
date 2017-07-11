@@ -1,7 +1,8 @@
 端口清单：
 
-| 1883|ActiveMQ消息服务|
+| 端口号|服务名|
 :---: | ---
+| 1883|ActiveMQ消息服务|
 | 1902|Thrift估分服务|
 | 5000|Online-Go网页|
 | 7050|HyperLedger区块链服务|
