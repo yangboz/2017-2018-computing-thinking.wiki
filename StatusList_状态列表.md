@@ -2,7 +2,7 @@ StatusList_状态列表，User(玩家)，Gamer(游戏)，Aier(智能代理)状�
 
 #### User(玩家)
 
-unTENANTED("untenanted", 1), STANDBY("standby", 0), PLAYING("playing", 3),TENANTED("tenanted",2);
+##### unTENANTED("untenanted", 1), STANDBY("standby", 0), PLAYING("playing", 3),TENANTED("tenanted",2);
 
 | 状态|说明|
 :---: | ---
@@ -13,7 +13,7 @@ unTENANTED("untenanted", 1), STANDBY("standby", 0), PLAYING("playing", 3),TENANT
 
 #### Gamer(游戏)
 
-STANDBY("standby", 0), PAIRED("paired", 1), PLAYING("playing", 2), ENDED("ended", 3),SAVED("saved", 4);
+##### STANDBY("standby", 0), PAIRED("paired", 1), PLAYING("playing", 2), ENDED("ended", 3),SAVED("saved", 4);
 
 | 状态|说明|
 :---: | ---
@@ -25,7 +25,7 @@ STANDBY("standby", 0), PAIRED("paired", 1), PLAYING("playing", 2), ENDED("ended"
 
 #### Aier(智能代理)
 
-STANDBY("standby", 0), PROPROCESS("preprocess", 1),TRAINING("training", 2),TRAINED("trained",3);
+##### STANDBY("standby", 0), PROPROCESS("preprocess", 1),TRAINING("training", 2),TRAINED("trained",3);
 
 | 状态|说明|
 :---: | ---
