@@ -3,9 +3,13 @@
 | 端口号|服务名|
 :---: | ---
 | 80|Wordpress围棋Wiki|
+| 81|Piwik统计分析|
 | 1883|ActiveMQ消息服务|
+| 3306|Mariadb|
 | 5000|Online-Go网页|
 | 7050|HyperLedger区块链服务|
+| 8080|MediaGoblin|
+| 8081|Jenkins|
 | 8100|Ionic网页|
 | 8095|JAVA业务逻辑服务|
 | 27017|MONGO数据库服务|
