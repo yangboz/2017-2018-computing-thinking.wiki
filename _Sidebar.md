@@ -4,4 +4,5 @@
 
 一个微服务一般完成某个特定的功能，比如围棋棋谱管理、围棋玩家管理等等。每一个微服务都是微型六角形应用，都有自己的业务逻辑和适配器。一些微服务还会发布API给其它微服务和应用客户端使用。其它微服务完成一个Web UI，运行时，每一个实例可能是一个云VM或者是Docker容器。
 
-[http://dockerone.com/uploads/article/20150524/0714fcab4f6d5951014e5613657c8289.png]
+
+![ms-services](http://dockerone.com/uploads/article/20150524/0714fcab4f6d5951014e5613657c8289.png)
