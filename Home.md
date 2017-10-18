@@ -89,3 +89,5 @@ Jupyter Notebook（此前被称为 IPython notebook）是一个交互式笔记�
 前端展现基于浏览器，可以远程使用（服务器上安装使用jupyter notebook）
 
 ### OpenModelica
+
+OpenModelica是一个开源的基于Modelica语言的建模和仿真环境，用于工业界和学术界研究。长期由非赢利组织 Open Source Modelica Consortium (OSMC) 开发.
