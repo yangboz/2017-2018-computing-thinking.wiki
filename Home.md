@@ -74,3 +74,7 @@ MediaWiki是由PHP开发的免费开源的维基程序，运行于PHP+mySQL环�
 ### Piwik
 
 Piwik是一个PHP和MySQL的开放源代码的Web统计软件. 它给你一些关于你的网站的实用统计报告，比如网页浏览人数, 访问最多的页面, 搜索引擎关键词等等… 
+
+### MediaGoblin
+
+MediaGoblin是一个免费软件媒体发布平台，任何人都可以运行。(MediaGoblin is a free software media publishing platform that anyone can run. )
