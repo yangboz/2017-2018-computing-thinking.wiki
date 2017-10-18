@@ -82,3 +82,10 @@ MediaGoblin是一个免费软件媒体发布平台，任何人都可以运行。
 ### Netlify
 
 Write frontend code. Push it. Netlify handle the rest. (https://www.netlify.com/)
+
+### Jupyter
+
+Jupyter Notebook（此前被称为 IPython notebook）是一个交互式笔记本，支持运行 40 多种编程语言。
+前端展现基于浏览器，可以远程使用（服务器上安装使用jupyter notebook）
+
+### OpenModelica
