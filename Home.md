@@ -78,3 +78,7 @@ Piwik是一个PHP和MySQL的开放源代码的Web统计软件. 它给你一些�
 ### MediaGoblin
 
 MediaGoblin是一个免费软件媒体发布平台，任何人都可以运行。(MediaGoblin is a free software media publishing platform that anyone can run. )
+
+### Netlify
+
+Write frontend code. Push it. Netlify handle the rest. (https://www.netlify.com/)
