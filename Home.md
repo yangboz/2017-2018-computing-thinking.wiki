@@ -91,3 +91,7 @@ Jupyter Notebook（此前被称为 IPython notebook）是一个交互式笔记�
 ### OpenModelica
 
 OpenModelica是一个开源的基于Modelica语言的建模和仿真环境，用于工业界和学术界研究。长期由非赢利组织 Open Source Modelica Consortium (OSMC) 开发.
+
+### GitLab
+
+GitLab 是一个用于仓库管理系统的开源项目，使用Git作为代码管理工具，并在此基础上搭建起来的web服务。
