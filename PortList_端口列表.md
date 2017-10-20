@@ -2,6 +2,8 @@
 
 | 端口号|服务名|
 :---: | ---
+| 22|SSH|
+| 23|Gitlab SSH|
 | 80|Wordpress围棋Wiki|
 | 81|Piwik统计分析|
 | 82|Gitlab|
