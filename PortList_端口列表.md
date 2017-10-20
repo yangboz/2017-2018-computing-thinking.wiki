@@ -4,6 +4,7 @@
 :---: | ---
 | 80|Wordpress围棋Wiki|
 | 81|Piwik统计分析|
+| 82|Gitlab|
 | 1883|ActiveMQ消息服务|
 | 3306|Mariadb|
 | 5000|Online-Go网页|
