@@ -2,11 +2,8 @@
 
 | 端口号|服务名|
 :---: | ---
-| 22|SSH|
-| 23|Gitlab SSH|
 | 80|Wordpress围棋Wiki|
 | 81|Piwik统计分析|
-| 82|Gitlab|
 | 1883|ActiveMQ消息服务|
 | 3306|Mariadb|
 | 5000|Online-Go网页|
@@ -18,5 +15,6 @@
 | 8100|Ionic网页|
 | 8123|DockerHub|
 | 8095|JAVA业务逻辑服务|
+| 10080|Gitlab网页|
 | 27017|MONGO数据库服务|
 | 2035|Docker服务|
