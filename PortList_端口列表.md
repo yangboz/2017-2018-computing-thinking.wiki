@@ -3,8 +3,8 @@
 | 端口号|服务名|
 :---: | ---
 | 80|Netlify|
-| 80|Wordpress围棋Wiki|
-| 81|Piwik统计分析|
+| 81|Wordpress围棋Wiki|
+| 92|Piwik统计分析|
 | 1883|ActiveMQ消息服务|
 | 3306|Mariadb|
 | 5000|Online-Go网页|
