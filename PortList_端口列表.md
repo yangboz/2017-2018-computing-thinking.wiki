@@ -19,5 +19,6 @@
 | 10080|Gitlab网页|
 | 27017|MONGO数据库服务|
 | 2035|Docker服务|
+| 9090|cAdvisor|
 
 
