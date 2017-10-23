@@ -2,6 +2,7 @@
 
 | 端口号|服务名|
 :---: | ---
+| 80|Netlify|
 | 80|Wordpress围棋Wiki|
 | 81|Piwik统计分析|
 | 1883|ActiveMQ消息服务|
@@ -18,3 +19,5 @@
 | 10080|Gitlab网页|
 | 27017|MONGO数据库服务|
 | 2035|Docker服务|
+
+
