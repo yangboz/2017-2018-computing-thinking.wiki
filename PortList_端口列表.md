@@ -20,5 +20,6 @@
 | 27017|MONGO数据库服务|
 | 2035|Docker服务|
 | 9090|cAdvisor|
+| 8000|JuypterHub|
 
 
